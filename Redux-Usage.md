@@ -9,13 +9,13 @@ const END_LOADING = "END_LOADING";
 
 export function beginLoading(){
   return {
-    type: ApplicationActions.BEGIN_LOADING
+    type:BEGIN_LOADING
   };
 }
 
 export function endLoading(){
   return {
-    type: ApplicationActions.END_LOADING
+    type:END_LOADING
   };
 }
 
